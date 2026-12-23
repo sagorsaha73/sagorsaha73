@@ -1,16 +1,47 @@
-## Hi there 👋
+# Hi, I'm Sagor Saha 👋
 
-<!--
-**sagorsaha73/sagorsaha73** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### CSE Undergraduate | Aspiring Cyber Security Professional
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Computer Science and Engineering student passionate about Cyber Security, Linux, Networking, and Ethical Hacking.
+
+## 🎯 About Me
+
+- 🎓 CSE Undergraduate Student
+- 🔐 Interested in Cyber Security
+- 🐧 Learning Kali Linux and Linux Administration
+- 🌐 Exploring Computer Networking
+- 💻 Practicing Git and GitHub
+- 🚀 Working towards becoming a Cyber Security Professional
+
+## 📚 Currently Learning
+
+- Linux Fundamentals
+- Computer Networking
+- Python Programming
+- Ethical Hacking Fundamentals
+- Git & GitHub
+
+## 🛠️ Tools & Technologies
+
+- Kali Linux
+- Git & GitHub
+- Python
+- Linux Terminal
+
+## 🎯 Future Goals
+
+- Learn Penetration Testing
+- Practice Web Application Security
+- Participate in CTF Challenges
+- Build Cyber Security Projects
+- Conduct Security Research
+
+## 📫 Connect With Me
+
+- GitHub: [@sagorsaha73](https://github.com/sagorsaha73)
+
+---
+
+⭐ Always Learning | Always Exploring | Always Improving
